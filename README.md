@@ -72,5 +72,6 @@ An internet connection is required for the initial genome acquisition.
 ## Author
 
 SALMA BOUCHEHBOUN
+Kenza SOUSSI
 
 Mohammed VI Polytechnic University (UM6P), 2026.
