@@ -1,0 +1,6 @@
+Query	Query_locus_tag	Query_product	Subject	Subject_locus_tag	Subject_product	Identity	Query_coverage	Subject_coverage	E_value	Bit_score
+AIB34502.1	PS417_02765	phosphate starvation-inducible protein PsiF	AIB40015.1	PD374_02875	phosphate starvation-inducible protein PsiF	96.97	99.0	100.0	2.33e-66	192.0
+AIB36230.1	PS417_11710	N(5)-hydroxyornithine transformylase PvdF	AIB42460.1	PD374_15520	N(5)-hydroxyornithine transformylase PvdF	92.727	99.63768115942028	100.0	0.0	525.0
+AIB36730.1	PS417_14270	phosphate ABC transporter substrate-binding protein	AIB42193.1	PD374_14145	phosphate ABC transporter substrate-binding protein	93.003	100.0	100.0	0.0	646.0
+AIB37370.1	PS417_17625	ornithine monooxygenase	AIB42711.1	PD374_16840	ornithine monooxygenase	94.607	100.0	100.0	0.0	867.0
+AIB37460.1	PS417_18095	iron-dicitrate transporter subunit FecD	AIB42973.1	PD374_18275	ABC transporter permease	38.163	85.40372670807453	84.13173652694611	2.29e-39	139.0

@@ -1,0 +1,17 @@
+name: pseudomonas-project4
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.11
+  - ipykernel
+  - ncbi-datasets-cli
+  - unzip
+  - seqkit
+  - blast
+  - biopython
+  - pandas
+  - matplotlib
+  - seaborn
